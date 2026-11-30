@@ -17,7 +17,7 @@ export const CONTACT = {
 };
 
 export const GIVEAWAY = {
-  active: true,
+  active: false,
   until: "2026-11-30T23:59:59",
   link: "https://www.instagram.com/p/DgTOLYBCVEw/"
 };
