@@ -577,25 +577,21 @@ export const CREATIONS = [
   {
     title: "Statua Bagy | One Piece (20 Cm)",
     category: "decorativi",
-    featured: true,
     images: ["images/bagy1.jpg", "images/bagy2.jpg", "images/bagy3.jpg", "images/bagy4.jpg", "images/bagy5.jpg", "images/bagy6.jpg"]
   },
   {
     title: "Statuetta di Laurea Personalizzata (15 Cm)",
     category: "custom",
-    featured: true,
     images: ["images/graduationstatue1.jpg", "images/graduationstatue2.jpg", "images/graduationstatue3.jpg", "images/graduationstatue4.jpg", "images/graduationstatue5.jpg"]
   },
   {
     title: "Statuetta di Famiglia Personalizzata (15 Cm)",
     category: "custom",
-    featured: true,
     images: ["images/family1.jpg", "images/family2.jpg", "images/family3.jpg", "images/family4.jpg", "images/family5.jpg", "images/family6.jpg"]
   },
   {
     title: "X-Men Gambit Funko Pop (15 Cm)",
     category: "funko",
-    featured: true,
     images: ["images/gambitfunko1.jpg", "images/gambitfunko2.jpg", "images/gambitfunko3.jpg", "images/gambitfunko4.jpg", "images/gambitfunko5.jpg"]
   },
   {
@@ -603,5 +599,21 @@ export const CREATIONS = [
     category: "decorativi",
     featured: true,
     images: ["images/blackcloverstatue1.jpg", "images/blackcloverstatue2.jpg", "images/blackcloverstatue3.jpg", "images/blackcloverstatue4.jpg", "images/blackcloverstatue5.jpg", "images/blackcloverstatue6.jpg", "images/blackcloverstatue7.jpg", "images/blackcloverstatue8.jpg"]
+  },
+  {
+    title: "Funko Pop Personalizzato",
+    category: "funko",
+    images: ["images/customfunkonove1.jpg", "images/customfunkonove2.jpg", "images/customfunkonove3.jpg"]
+  },
+  {
+    title: "Chibi Spiderman (12 Cm)",
+    category: "decorativi",
+    images: ["images/chibyspiderman1.jpg", "images/chibyspiderman2.jpg", "images/chibyspiderman3.jpg", "images/chibyspiderman4.jpg", "images/chibyspiderman5.jpg"]
+  },
+  {
+    title: "Blade Of Chaos | God Of War (60 Cm)",
+    category: "decorativi",
+    featured: true,
+    images: ["images/bladeofchaos1.jpg", "images/bladeofchaos2.jpg", "images/bladeofchaos3.jpg", "images/bladeofchaos4.jpg"]
   },
 ];
